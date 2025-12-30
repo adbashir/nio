@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PGP Public Key</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: auto;
+    }
+
+    h1 {
+      margin-bottom: 0.25rem;
+    }
+
+    .fingerprint {
+      font-family: monospace;
+      background: #020617;
+      padding: 1rem;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1rem;
+      background: #2563eb;
+      color: white;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>🔐 PGP Public Key</h1>
+    <p>
+      This page hosts my OpenPGP public key for encrypted communication.
+    </p>
+
+    <h3>Fingerprint</h3>
+    <div class="fingerprint">
+      1234 5678 90AB CDEF 1234 5678 90AB CDEF 1234 5678
+    </div>
+
+    <a class="btn" href="/pgp/publickey.asc" download>
+      Download public key (.asc)
+    </a>
+
+    <h3 style="margin-top:2rem;">Verify</h3>
+    <p>
+      You can verify this key using:
+    </p>
+    <pre class="fingerprint">
+gpg --import publickey.asc
+gpg --fingerprint
+    </pre>
+
+    <footer>
+      Hosted on GitHub Pages · HTTPS enabled · Static & tamper-resistant
+    </footer>
+  </main>
+</body>
+</html>
